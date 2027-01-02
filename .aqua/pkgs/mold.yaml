@@ -1,5 +1,5 @@
 ---
 packages:
-- name: rui314/mold@v3.1.0
+- name: rui314/mold@v3.2.0
   tags:
   - mold
